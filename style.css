@@ -1,0 +1,149 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #4984eb);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.container {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 450px;
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* Input groups */
+.input-name {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* Icons */
+.input-name i {
+  position: absolute;
+  top: 13px;
+  left: 15px;
+  color: #888;
+  font-size: 16px;
+}
+
+/* Text and password inputs */
+.name,
+.text-name {
+  width: 100%;
+  padding: 12px 15px 12px 40px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.name:focus,
+.text-name:focus,
+.country:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 5px rgba(37, 117, 252, 0.4);
+}
+
+/* First + Last Name in one row */
+.input-name span {
+  display: inline-block;
+  width: 48%;
+  margin-left: 4%;
+}
+
+.input-name .name:first-child {
+  width: 48%;
+}
+
+/* Gender Radio Buttons */
+.radio-button {
+  margin-right: 6px;
+}
+
+.input-name label {
+  margin-right: 15px;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Country Dropdown */
+.country {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  appearance: none;
+  cursor: pointer;
+}
+
+.arrow {
+  position: absolute;
+  top: 14px;
+  right: 15px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 6px solid #555;
+  pointer-events: none;
+}
+
+/* Checkbox */
+.check-button {
+  margin-right: 10px;
+}
+
+.input-name label {
+  font-size: 14px;
+}
+
+/* Submit button */
+.button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 25px;
+  }
+
+  .input-name span,
+  .input-name .name:first-child {
+    width: 100%;
+    margin-left: 0;
+  }
+}
